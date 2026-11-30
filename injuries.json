@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T22:39:18.956675+00:00",
+  "updated_at": "2026-11-30T08:08:20.905255+00:00",
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "teams": {
     "ATL": [
@@ -121,6 +121,13 @@
     ],
     "DAL": [
       {
+        "name": "Daniel Gafford",
+        "pos": "Forward",
+        "st": "Day-To-Day",
+        "detail": "Shoulder",
+        "returnDate": "2026-11-30"
+      },
+      {
         "name": "Caleb Martin",
         "pos": "Forward",
         "st": "Day-To-Day",
@@ -128,18 +135,18 @@
         "returnDate": "2026-11-30"
       },
       {
-        "name": "Kyrie Irving",
-        "pos": "Guard",
-        "st": "Day-To-Day",
-        "detail": "Knee",
-        "returnDate": "2026-11-30"
-      },
-      {
         "name": "Tobi Lawal",
         "pos": "Forward",
         "st": "Out",
         "detail": "Groin",
-        "returnDate": "2026-11-30"
+        "returnDate": "2026-12-02"
+      },
+      {
+        "name": "Dereck Lively II",
+        "pos": "Center",
+        "st": "Out",
+        "detail": "Foot",
+        "returnDate": "2026-12-02"
       },
       {
         "name": "Sergio de Larrea",
@@ -149,13 +156,6 @@
         "returnDate": "2026-12-14"
       },
       {
-        "name": "Dereck Lively II",
-        "pos": "Center",
-        "st": "Out",
-        "detail": "Foot",
-        "returnDate": "2026-11-30"
-      },
-      {
         "name": "Tarik Biberovic",
         "pos": "Forward",
         "st": "Out",
@@ -163,7 +163,15 @@
         "returnDate": "2026-12-04"
       }
     ],
-    "DEN": [],
+    "DEN": [
+      {
+        "name": "Spencer Jones",
+        "pos": "Forward",
+        "st": "Day-To-Day",
+        "detail": "Thumb",
+        "returnDate": "2026-11-30"
+      }
+    ],
     "DET": [
       {
         "name": "Duncan Robinson",
@@ -203,18 +211,11 @@
     ],
     "GSW": [
       {
-        "name": "Gui Santos",
-        "pos": "Forward",
-        "st": "Day-To-Day",
-        "detail": "Knee",
-        "returnDate": "2026-11-29"
-      },
-      {
         "name": "Stephen Curry",
         "pos": "Guard",
         "st": "Out",
         "detail": "Abdomen",
-        "returnDate": "2026-12-12"
+        "returnDate": "2026-12-07"
       },
       {
         "name": "Kristaps Porzingis",
@@ -348,39 +349,11 @@
     "MIA": [],
     "MIL": [
       {
-        "name": "Kyle Kuzma",
-        "pos": "Forward",
-        "st": "Day-To-Day",
-        "detail": "Foot",
-        "returnDate": "2026-11-30"
-      },
-      {
-        "name": "Jaime Jaquez Jr.",
-        "pos": "Forward",
-        "st": "Day-To-Day",
-        "detail": "Ankle",
-        "returnDate": "2026-11-30"
-      },
-      {
-        "name": "Kasparas Jakucionis",
-        "pos": "Guard",
-        "st": "Day-To-Day",
-        "detail": "Ankle",
-        "returnDate": "2026-11-30"
-      },
-      {
-        "name": "Tyler Herro",
-        "pos": "Guard",
-        "st": "Day-To-Day",
-        "detail": "Foot",
-        "returnDate": "2026-11-30"
-      },
-      {
         "name": "Myles Turner",
         "pos": "Center",
-        "st": "Day-To-Day",
-        "detail": "Leg",
-        "returnDate": "2026-11-30"
+        "st": "Out",
+        "detail": "Knee",
+        "returnDate": "2026-12-02"
       }
     ],
     "MIN": [
@@ -397,13 +370,6 @@
         "st": "Day-To-Day",
         "detail": "Ankle",
         "returnDate": "2026-12-04"
-      },
-      {
-        "name": "Rudy Gobert",
-        "pos": "Center",
-        "st": "Day-To-Day",
-        "detail": "Foot",
-        "returnDate": "2026-11-29"
       },
       {
         "name": "LaMelo Ball",
@@ -615,6 +581,13 @@
       }
     ],
     "POR": [
+      {
+        "name": "Deni Avdija",
+        "pos": "Forward",
+        "st": "Day-To-Day",
+        "detail": "Leg",
+        "returnDate": "2026-12-01"
+      },
       {
         "name": "Robert Williams III",
         "pos": "Center",
