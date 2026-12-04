@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T18:07:26.782127+00:00",
+  "updated_at": "2026-12-04T10:15:03.395052+00:00",
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "teams": {
     "ATL": [
@@ -67,13 +67,6 @@
     ],
     "CHI": [
       {
-        "name": "Leonard Miller",
-        "pos": "Forward",
-        "st": "Day-To-Day",
-        "detail": "Hamstring",
-        "returnDate": "2026-12-03"
-      },
-      {
         "name": "Norman Powell",
         "pos": "Guard",
         "st": "Out",
@@ -89,13 +82,6 @@
       }
     ],
     "CLE": [
-      {
-        "name": "James Harden",
-        "pos": "Guard",
-        "st": "Day-To-Day",
-        "detail": "Illness",
-        "returnDate": "2026-12-03"
-      },
       {
         "name": "Norchad Omier",
         "pos": "Center",
@@ -138,7 +124,7 @@
         "pos": "Forward",
         "st": "Out",
         "detail": "Groin",
-        "returnDate": "2026-12-14"
+        "returnDate": "2026-12-04"
       },
       {
         "name": "Tarik Biberovic",
@@ -374,7 +360,15 @@
         "returnDate": "2027-01-18"
       }
     ],
-    "MIA": [],
+    "MIA": [
+      {
+        "name": "Pelle Larsson",
+        "pos": "Guard",
+        "st": "Day-To-Day",
+        "detail": "Ankle",
+        "returnDate": "2026-12-07"
+      }
+    ],
     "MIL": [
       {
         "name": "Kasparas Jakucionis",
@@ -564,39 +558,18 @@
     ],
     "PHI": [
       {
-        "name": "Joel Embiid",
-        "pos": "Center",
-        "st": "Day-To-Day",
-        "detail": "Foot",
-        "returnDate": "2026-12-04"
-      },
-      {
-        "name": "Dominick Barlow",
-        "pos": "Forward",
-        "st": "Day-To-Day",
-        "detail": "Back",
-        "returnDate": "2026-12-04"
-      },
-      {
-        "name": "LeBron James",
-        "pos": "Forward",
-        "st": "Day-To-Day",
-        "detail": "Back",
-        "returnDate": "2026-12-04"
-      },
-      {
         "name": "Dean Wade",
         "pos": "Forward",
         "st": "Out",
         "detail": "Hamstring",
-        "returnDate": "2026-12-04"
+        "returnDate": "2026-12-08"
       },
       {
         "name": "Jaylen Brown",
         "pos": "Guard",
         "st": "Out",
         "detail": "Hamstring",
-        "returnDate": "2026-12-04"
+        "returnDate": "2026-12-08"
       },
       {
         "name": "Ariel Hukporti",
@@ -624,18 +597,11 @@
     ],
     "POR": [
       {
-        "name": "Chris Youngblood",
-        "pos": "Guard",
-        "st": "Out",
-        "detail": "Heel",
-        "returnDate": "2026-12-03"
-      },
-      {
         "name": "Robert Williams III",
         "pos": "Center",
-        "st": "Day-To-Day",
+        "st": "Out",
         "detail": "Illness",
-        "returnDate": "2026-12-03"
+        "returnDate": "2026-12-05"
       },
       {
         "name": "Yang Hansen",
@@ -684,25 +650,18 @@
     ],
     "SAS": [
       {
-        "name": "Stephon Castle",
-        "pos": "Guard",
-        "st": "Day-To-Day",
-        "detail": "Hip",
-        "returnDate": "2026-12-04"
+        "name": "Jayden Quaintance",
+        "pos": "Forward",
+        "st": "Out",
+        "detail": "Knee",
+        "returnDate": "2026-12-13"
       },
       {
         "name": "Tobias Harris",
         "pos": "Forward",
         "st": "Out",
         "detail": "Calf",
-        "returnDate": "2026-12-04"
-      },
-      {
-        "name": "Jayden Quaintance",
-        "pos": "Forward",
-        "st": "Out",
-        "detail": "Knee",
-        "returnDate": "2026-12-04"
+        "returnDate": "2026-12-13"
       }
     ],
     "TOR": [
@@ -753,7 +712,7 @@
       {
         "name": "Josh Green",
         "pos": "Guard",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Ankle",
         "returnDate": "2026-12-06"
       },
