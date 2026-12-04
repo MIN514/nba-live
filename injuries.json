@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T10:15:03.395052+00:00",
+  "updated_at": "2026-12-04T20:44:17.277296+00:00",
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "teams": {
     "ATL": [
@@ -207,7 +207,7 @@
         "pos": "Guard",
         "st": "Out",
         "detail": "Knee",
-        "returnDate": "2026-12-07"
+        "returnDate": "2026-12-30"
       },
       {
         "name": "Jimmy Butler III",
@@ -237,9 +237,9 @@
       {
         "name": "Quenton Jackson",
         "pos": "Guard",
-        "st": "Day-To-Day",
+        "st": "Out",
         "detail": "Foot",
-        "returnDate": "2026-12-07"
+        "returnDate": "2027-02-26"
       },
       {
         "name": "T.J. McConnell",
@@ -461,6 +461,13 @@
     ],
     "NYK": [
       {
+        "name": "Andre Drummond",
+        "pos": "Center",
+        "st": "Out",
+        "detail": "Concussion",
+        "returnDate": "2026-12-06"
+      },
+      {
         "name": "Karl-Anthony Towns",
         "pos": "Center",
         "st": "Day-To-Day",
@@ -472,13 +479,6 @@
         "pos": "Guard",
         "st": "Day-To-Day",
         "detail": "Foot",
-        "returnDate": "2026-12-06"
-      },
-      {
-        "name": "Andre Drummond",
-        "pos": "Center",
-        "st": "Out",
-        "detail": "Concussion",
         "returnDate": "2026-12-06"
       }
     ],
@@ -532,7 +532,7 @@
         "pos": "Forward",
         "st": "Out",
         "detail": "Ankle",
-        "returnDate": "2026-12-06"
+        "returnDate": "2026-12-14"
       },
       {
         "name": "Izaiyah Nelson",
@@ -650,17 +650,17 @@
     ],
     "SAS": [
       {
-        "name": "Jayden Quaintance",
-        "pos": "Forward",
-        "st": "Out",
-        "detail": "Knee",
-        "returnDate": "2026-12-13"
-      },
-      {
         "name": "Tobias Harris",
         "pos": "Forward",
         "st": "Out",
         "detail": "Calf",
+        "returnDate": "2026-12-13"
+      },
+      {
+        "name": "Jayden Quaintance",
+        "pos": "Forward",
+        "st": "Out",
+        "detail": "Knee",
         "returnDate": "2026-12-13"
       }
     ],
