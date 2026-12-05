@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T07:37:37.848100+00:00",
+  "updated_at": "2026-12-05T17:09:25.425421+00:00",
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "teams": {
     "ATL": [
@@ -8,7 +8,7 @@
         "pos": "Guard",
         "st": "Day-To-Day",
         "detail": "Shoulder",
-        "returnDate": "2026-12-12"
+        "returnDate": "2026-12-08"
       },
       {
         "name": "Asa Newell",
@@ -29,7 +29,7 @@
         "pos": "Forward",
         "st": "Out",
         "detail": "Foot",
-        "returnDate": "2026-12-12"
+        "returnDate": "2026-12-19"
       },
       {
         "name": "Henri Veesaar",
@@ -441,10 +441,17 @@
         "pos": "Forward",
         "st": "Day-To-Day",
         "detail": "Knee",
-        "returnDate": "2026-12-04"
+        "returnDate": "2026-12-06"
       }
     ],
     "NYK": [
+      {
+        "name": "Jaden Akins",
+        "pos": "Guard",
+        "st": "Day-To-Day",
+        "detail": "Ankle",
+        "returnDate": "2026-12-06"
+      },
       {
         "name": "Andre Drummond",
         "pos": "Center",
@@ -547,14 +554,14 @@
         "pos": "Forward",
         "st": "Out",
         "detail": "Hamstring",
-        "returnDate": "2026-12-08"
+        "returnDate": "2026-12-12"
       },
       {
         "name": "Jaylen Brown",
         "pos": "Guard",
         "st": "Out",
         "detail": "Hamstring",
-        "returnDate": "2026-12-08"
+        "returnDate": "2026-12-12"
       },
       {
         "name": "Ariel Hukporti",
@@ -646,7 +653,7 @@
         "pos": "Forward",
         "st": "Out",
         "detail": "Calf",
-        "returnDate": "2026-12-13"
+        "returnDate": "2026-12-08"
       },
       {
         "name": "Jayden Quaintance",
