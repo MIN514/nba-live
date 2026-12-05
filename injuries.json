@@ -1,8 +1,15 @@
 {
-  "updated_at": "2026-12-04T20:44:17.277296+00:00",
+  "updated_at": "2026-12-05T07:37:37.848100+00:00",
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "teams": {
     "ATL": [
+      {
+        "name": "Luguentz Dort",
+        "pos": "Guard",
+        "st": "Day-To-Day",
+        "detail": "Shoulder",
+        "returnDate": "2026-12-12"
+      },
       {
         "name": "Asa Newell",
         "pos": "Forward",
@@ -108,23 +115,16 @@
       {
         "name": "Marcus Sasser",
         "pos": "Guard",
-        "st": "Day-To-Day",
+        "st": "Out",
         "detail": "Leg",
-        "returnDate": "2026-12-04"
+        "returnDate": "2026-12-14"
       },
       {
         "name": "Caleb Martin",
         "pos": "Forward",
-        "st": "Day-To-Day",
-        "detail": "Ankle",
-        "returnDate": "2026-12-04"
-      },
-      {
-        "name": "Tobi Lawal",
-        "pos": "Forward",
         "st": "Out",
-        "detail": "Groin",
-        "returnDate": "2026-12-04"
+        "detail": "Ankle",
+        "returnDate": "2026-12-14"
       },
       {
         "name": "Tarik Biberovic",
@@ -159,24 +159,24 @@
     ],
     "DET": [
       {
-        "name": "Jalen Duren",
-        "pos": "Center",
+        "name": "Ebuka Okorie",
+        "pos": "Guard",
         "st": "Out",
-        "detail": "Ankle",
-        "returnDate": "2026-12-13"
+        "detail": "Oblique",
+        "returnDate": "2026-12-05"
       },
       {
         "name": "Cade Cunningham",
         "pos": "Guard",
         "st": "Out",
         "detail": "Knee",
-        "returnDate": "2026-12-05"
+        "returnDate": "2026-12-13"
       },
       {
-        "name": "Ebuka Okorie",
-        "pos": "Guard",
+        "name": "Jalen Duren",
+        "pos": "Center",
         "st": "Out",
-        "detail": "Oblique",
+        "detail": "Ankle",
         "returnDate": "2026-12-13"
       },
       {
@@ -217,22 +217,7 @@
         "returnDate": "2027-01-02"
       }
     ],
-    "HOU": [
-      {
-        "name": "Fred VanVleet",
-        "pos": "Guard",
-        "st": "Day-To-Day",
-        "detail": "Rest",
-        "returnDate": "2026-12-06"
-      },
-      {
-        "name": "Isaiah Crawford",
-        "pos": "Forward",
-        "st": "Day-To-Day",
-        "detail": "Knee",
-        "returnDate": "2026-12-06"
-      }
-    ],
+    "HOU": [],
     "IND": [
       {
         "name": "Quenton Jackson",
@@ -272,6 +257,13 @@
     ],
     "LAC": [
       {
+        "name": "Yanic Konan Niederhauser",
+        "pos": "Center",
+        "st": "Out",
+        "detail": "Toe",
+        "returnDate": "2026-12-10"
+      },
+      {
         "name": "Darius Garland",
         "pos": "Guard",
         "st": "Day-To-Day",
@@ -290,13 +282,6 @@
         "pos": "Forward",
         "st": "Day-To-Day",
         "detail": "Hamstring",
-        "returnDate": "2026-12-06"
-      },
-      {
-        "name": "Yanic Konan Niederhauser",
-        "pos": "Center",
-        "st": "Out",
-        "detail": "Toe",
         "returnDate": "2026-12-06"
       },
       {
@@ -597,6 +582,13 @@
     ],
     "POR": [
       {
+        "name": "Yang Hansen",
+        "pos": "Center",
+        "st": "Out",
+        "detail": "Ankle",
+        "returnDate": "2026-12-12"
+      },
+      {
         "name": "Robert Williams III",
         "pos": "Center",
         "st": "Out",
@@ -604,10 +596,10 @@
         "returnDate": "2026-12-05"
       },
       {
-        "name": "Yang Hansen",
-        "pos": "Center",
-        "st": "Out",
-        "detail": "Ankle",
+        "name": "Jrue Holiday",
+        "pos": "Guard",
+        "st": "Day-To-Day",
+        "detail": "Shoulder",
         "returnDate": "2026-12-05"
       },
       {
@@ -615,7 +607,7 @@
         "pos": "Guard",
         "st": "Out",
         "detail": "Calf",
-        "returnDate": "2026-12-05"
+        "returnDate": "2026-12-12"
       },
       {
         "name": "Vit Krejci",
@@ -666,6 +658,13 @@
     ],
     "TOR": [
       {
+        "name": "Kawhi Leonard",
+        "pos": "Forward",
+        "st": "Out",
+        "detail": "Knee",
+        "returnDate": "2026-12-13"
+      },
+      {
         "name": "Collin Murray-Boyles",
         "pos": "Forward",
         "st": "Day-To-Day",
@@ -691,13 +690,6 @@
         "pos": "Guard",
         "st": "Day-To-Day",
         "detail": "Foot",
-        "returnDate": "2026-12-07"
-      },
-      {
-        "name": "Kawhi Leonard",
-        "pos": "Forward",
-        "st": "Out",
-        "detail": "Knee",
         "returnDate": "2026-12-07"
       },
       {
