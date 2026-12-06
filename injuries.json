@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T01:39:57.225177+00:00",
+  "updated_at": "2026-12-06T13:22:54.597551+00:00",
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "teams": {
     "ATL": [
@@ -166,6 +166,20 @@
     ],
     "DET": [
       {
+        "name": "Paul Reed",
+        "pos": "Forward",
+        "st": "Day-To-Day",
+        "detail": "Ankle",
+        "returnDate": "2026-12-10"
+      },
+      {
+        "name": "Javonte Green",
+        "pos": "Guard",
+        "st": "Out",
+        "detail": "Groin",
+        "returnDate": "2026-12-13"
+      },
+      {
         "name": "Cade Cunningham",
         "pos": "Guard",
         "st": "Out",
@@ -272,32 +286,11 @@
         "returnDate": "2026-12-10"
       },
       {
-        "name": "Darius Garland",
-        "pos": "Guard",
-        "st": "Day-To-Day",
-        "detail": "Groin",
-        "returnDate": "2026-12-06"
-      },
-      {
-        "name": "Brandon Ingram",
-        "pos": "Forward",
-        "st": "Day-To-Day",
-        "detail": "Achilles",
-        "returnDate": "2026-12-06"
-      },
-      {
-        "name": "Rui Hachimura",
-        "pos": "Forward",
-        "st": "Day-To-Day",
-        "detail": "Hamstring",
-        "returnDate": "2026-12-06"
-      },
-      {
         "name": "Bradley Beal",
         "pos": "Guard",
         "st": "Out",
         "detail": "Knee",
-        "returnDate": "2026-12-06"
+        "returnDate": "2026-12-10"
       },
       {
         "name": "Jordan Miller",
