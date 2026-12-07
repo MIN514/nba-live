@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T22:45:32.232979+00:00",
+  "updated_at": "2026-12-07T07:58:37.599361+00:00",
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "teams": {
     "ATL": [
@@ -99,7 +99,7 @@
       {
         "name": "Meleek Thomas",
         "pos": "Guard",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Illness",
         "returnDate": "2026-12-10"
       },
@@ -352,7 +352,7 @@
       {
         "name": "Jaden McDaniels",
         "pos": "Forward",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Illness",
         "returnDate": "2026-12-10"
       },
@@ -412,7 +412,7 @@
       {
         "name": "OG Anunoby",
         "pos": "Forward",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Hamstring",
         "returnDate": "2026-12-10"
       },
@@ -663,7 +663,7 @@
       {
         "name": "Deandre Ayton",
         "pos": "Center",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Illness",
         "returnDate": "2026-12-10"
       },
