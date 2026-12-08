@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T21:49:39.706457+00:00",
+  "updated_at": "2026-12-08T10:52:55.014820+00:00",
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "teams": {
     "ATL": [
@@ -58,13 +58,6 @@
     ],
     "CHA": [
       {
-        "name": "Coby White",
-        "pos": "Guard",
-        "st": "Day-To-Day",
-        "detail": "Back",
-        "returnDate": "2026-12-07"
-      },
-      {
         "name": "Kon Knueppel",
         "pos": "Guard",
         "st": "Out",
@@ -73,6 +66,13 @@
       }
     ],
     "CHI": [
+      {
+        "name": "Josh Giddey",
+        "pos": "Guard",
+        "st": "Day-To-Day",
+        "detail": "Hamstring",
+        "returnDate": "2026-12-10"
+      },
       {
         "name": "Norman Powell",
         "pos": "Guard",
@@ -217,13 +217,6 @@
         "returnDate": "2026-12-10"
       },
       {
-        "name": "Stephen Curry",
-        "pos": "Guard",
-        "st": "Out",
-        "detail": "Abdomen",
-        "returnDate": "2026-12-07"
-      },
-      {
         "name": "Kristaps Porzingis",
         "pos": "Center",
         "st": "Out",
@@ -295,11 +288,32 @@
     "LAL": [],
     "MEM": [
       {
+        "name": "Cedric Coward",
+        "pos": "Forward",
+        "st": "Day-To-Day",
+        "detail": "Calf",
+        "returnDate": "2026-12-08"
+      },
+      {
+        "name": "Jerami Grant",
+        "pos": "Forward",
+        "st": "Out",
+        "detail": "Calf",
+        "returnDate": "2026-12-08"
+      },
+      {
         "name": "Scotty Pippen Jr.",
         "pos": "Guard",
         "st": "Out",
         "detail": "Back",
-        "returnDate": "2026-12-12"
+        "returnDate": "2026-12-08"
+      },
+      {
+        "name": "Ty Jerome",
+        "pos": "Guard",
+        "st": "Day-To-Day",
+        "detail": "Hamstring",
+        "returnDate": "2026-12-08"
       },
       {
         "name": "Cameron Boozer",
@@ -307,13 +321,6 @@
         "st": "Out",
         "detail": "Ankle",
         "returnDate": "2026-12-21"
-      },
-      {
-        "name": "Jerami Grant",
-        "pos": "Forward",
-        "st": "Out",
-        "detail": "Calf",
-        "returnDate": "2026-12-12"
       },
       {
         "name": "GG Jackson",
@@ -332,18 +339,18 @@
     ],
     "MIA": [
       {
-        "name": "Pelle Larsson",
-        "pos": "Guard",
-        "st": "Day-To-Day",
-        "detail": "Ankle",
-        "returnDate": "2026-12-07"
-      },
-      {
         "name": "Giannis Antetokounmpo",
         "pos": "Forward",
         "st": "Day-To-Day",
         "detail": "Toe",
-        "returnDate": "2026-12-07"
+        "returnDate": "2026-12-10"
+      },
+      {
+        "name": "Klay Thompson",
+        "pos": "Guard",
+        "st": "Day-To-Day",
+        "detail": "Ankle",
+        "returnDate": "2026-12-10"
       }
     ],
     "MIL": [
@@ -603,7 +610,7 @@
         "pos": "Forward",
         "st": "Out",
         "detail": "Calf",
-        "returnDate": "2026-12-08"
+        "returnDate": "2026-12-13"
       },
       {
         "name": "Jayden Quaintance",
@@ -615,18 +622,18 @@
     ],
     "TOR": [
       {
+        "name": "RJ Barrett",
+        "pos": "Forward",
+        "st": "Out",
+        "detail": "Hamstring",
+        "returnDate": "2026-12-10"
+      },
+      {
         "name": "Trayce Jackson-Davis",
         "pos": "Forward",
         "st": "Out",
         "detail": "Ankle",
         "returnDate": "2026-12-22"
-      },
-      {
-        "name": "RJ Barrett",
-        "pos": "Forward",
-        "st": "Out",
-        "detail": "Hamstring",
-        "returnDate": "2026-12-07"
       },
       {
         "name": "Kawhi Leonard",
