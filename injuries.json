@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T10:52:55.014820+00:00",
+  "updated_at": "2026-12-08T23:30:16.604854+00:00",
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "teams": {
     "ATL": [
@@ -62,7 +62,7 @@
         "pos": "Guard",
         "st": "Out",
         "detail": "Hamstring",
-        "returnDate": "2026-12-12"
+        "returnDate": "2026-12-16"
       }
     ],
     "CHI": [
@@ -212,7 +212,7 @@
       {
         "name": "Gary Payton II",
         "pos": "Guard",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Knee",
         "returnDate": "2026-12-10"
       },
@@ -285,8 +285,30 @@
         "returnDate": "2027-03-02"
       }
     ],
-    "LAL": [],
+    "LAL": [
+      {
+        "name": "Luka Doncic",
+        "pos": "Guard",
+        "st": "Day-To-Day",
+        "detail": "Calf",
+        "returnDate": "2026-12-10"
+      },
+      {
+        "name": "Austin Reaves",
+        "pos": "Guard",
+        "st": "Day-To-Day",
+        "detail": "Heel",
+        "returnDate": "2026-12-10"
+      }
+    ],
     "MEM": [
+      {
+        "name": "Ty Jerome",
+        "pos": "Guard",
+        "st": "Out",
+        "detail": "Hamstring",
+        "returnDate": "2026-12-11"
+      },
       {
         "name": "Cedric Coward",
         "pos": "Forward",
@@ -306,13 +328,6 @@
         "pos": "Guard",
         "st": "Out",
         "detail": "Back",
-        "returnDate": "2026-12-08"
-      },
-      {
-        "name": "Ty Jerome",
-        "pos": "Guard",
-        "st": "Day-To-Day",
-        "detail": "Hamstring",
         "returnDate": "2026-12-08"
       },
       {
@@ -403,14 +418,14 @@
       {
         "name": "Karlo Matkovic",
         "pos": "Forward",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Achilles",
         "returnDate": "2026-12-10"
       },
       {
         "name": "Bennedict Mathurin",
         "pos": "Guard",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Foot",
         "returnDate": "2026-12-10"
       },
@@ -424,18 +439,18 @@
     ],
     "NYK": [
       {
-        "name": "Dalton Knecht",
-        "pos": "Forward",
-        "st": "Day-To-Day",
-        "detail": "Knee",
-        "returnDate": "2026-12-08"
-      },
-      {
         "name": "OG Anunoby",
         "pos": "Forward",
         "st": "Day-To-Day",
         "detail": "Hamstring",
         "returnDate": "2026-12-10"
+      },
+      {
+        "name": "Dalton Knecht",
+        "pos": "Forward",
+        "st": "Day-To-Day",
+        "detail": "Knee",
+        "returnDate": "2026-12-08"
       },
       {
         "name": "Jordan Clarkson",
@@ -517,7 +532,7 @@
         "name": "Dean Wade",
         "pos": "Forward",
         "st": "Out",
-        "detail": "Illness",
+        "detail": "Hamstring",
         "returnDate": "2026-12-10"
       },
       {
@@ -606,6 +621,13 @@
     ],
     "SAS": [
       {
+        "name": "Luke Kornet",
+        "pos": "Center",
+        "st": "Out",
+        "detail": "Personal",
+        "returnDate": "2026-12-13"
+      },
+      {
         "name": "Tobias Harris",
         "pos": "Forward",
         "st": "Out",
@@ -645,6 +667,20 @@
     ],
     "UTA": [
       {
+        "name": "Lauri Markkanen",
+        "pos": "Forward",
+        "st": "Out",
+        "detail": "Hand",
+        "returnDate": "2027-01-04"
+      },
+      {
+        "name": "Jaren Jackson Jr.",
+        "pos": "Forward",
+        "st": "Out",
+        "detail": "Knee",
+        "returnDate": "2026-12-23"
+      },
+      {
         "name": "Svi Mykhailiuk",
         "pos": "Guard",
         "st": "Out",
@@ -657,20 +693,6 @@
         "st": "Out",
         "detail": "Ankle",
         "returnDate": "2026-12-16"
-      },
-      {
-        "name": "Lauri Markkanen",
-        "pos": "Forward",
-        "st": "Out",
-        "detail": "Hand",
-        "returnDate": "2027-01-04"
-      },
-      {
-        "name": "Jaren Jackson Jr.",
-        "pos": "Forward",
-        "st": "Out",
-        "detail": "Knee",
-        "returnDate": "2026-12-14"
       }
     ],
     "WAS": [
