@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T23:30:16.604854+00:00",
+  "updated_at": "2026-12-09T11:11:34.596553+00:00",
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "teams": {
     "ATL": [
@@ -305,30 +305,16 @@
       {
         "name": "Ty Jerome",
         "pos": "Guard",
-        "st": "Out",
-        "detail": "Hamstring",
-        "returnDate": "2026-12-11"
-      },
-      {
-        "name": "Cedric Coward",
-        "pos": "Forward",
         "st": "Day-To-Day",
-        "detail": "Calf",
-        "returnDate": "2026-12-08"
+        "detail": "Hamstring",
+        "returnDate": "2026-12-12"
       },
       {
         "name": "Jerami Grant",
         "pos": "Forward",
         "st": "Out",
         "detail": "Calf",
-        "returnDate": "2026-12-08"
-      },
-      {
-        "name": "Scotty Pippen Jr.",
-        "pos": "Guard",
-        "st": "Out",
-        "detail": "Back",
-        "returnDate": "2026-12-08"
+        "returnDate": "2026-12-12"
       },
       {
         "name": "Cameron Boozer",
@@ -450,7 +436,7 @@
         "pos": "Forward",
         "st": "Day-To-Day",
         "detail": "Knee",
-        "returnDate": "2026-12-08"
+        "returnDate": "2026-12-11"
       },
       {
         "name": "Jordan Clarkson",
@@ -623,16 +609,30 @@
       {
         "name": "Luke Kornet",
         "pos": "Center",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Personal",
-        "returnDate": "2026-12-13"
+        "returnDate": "2026-12-11"
+      },
+      {
+        "name": "Keldon Johnson",
+        "pos": "Forward",
+        "st": "Day-To-Day",
+        "detail": "Hamstring",
+        "returnDate": "2026-12-11"
+      },
+      {
+        "name": "Dylan Harper",
+        "pos": "Guard",
+        "st": "Day-To-Day",
+        "detail": "Ankle",
+        "returnDate": "2026-12-11"
       },
       {
         "name": "Tobias Harris",
         "pos": "Forward",
         "st": "Out",
         "detail": "Calf",
-        "returnDate": "2026-12-13"
+        "returnDate": "2026-12-11"
       },
       {
         "name": "Jayden Quaintance",
