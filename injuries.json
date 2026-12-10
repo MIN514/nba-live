@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T02:56:52.461905+00:00",
+  "updated_at": "2026-12-10T19:36:07.411527+00:00",
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "teams": {
     "ATL": [
@@ -67,34 +67,27 @@
     ],
     "CHI": [
       {
-        "name": "Josh Giddey",
-        "pos": "Guard",
-        "st": "Day-To-Day",
-        "detail": "Hamstring",
-        "returnDate": "2026-12-10"
-      },
-      {
         "name": "Caleb Wilson",
         "pos": "Forward",
         "st": "Out",
         "detail": "Hand",
-        "returnDate": "2026-12-13"
+        "returnDate": "2026-12-21"
       }
     ],
     "CLE": [
-      {
-        "name": "Craig Porter Jr.",
-        "pos": "Guard",
-        "st": "Out",
-        "detail": "Illness",
-        "returnDate": "2026-12-12"
-      },
       {
         "name": "Meleek Thomas",
         "pos": "Guard",
         "st": "Day-To-Day",
         "detail": "Illness",
         "returnDate": "2026-12-10"
+      },
+      {
+        "name": "Craig Porter Jr.",
+        "pos": "Guard",
+        "st": "Out",
+        "detail": "Illness",
+        "returnDate": "2026-12-12"
       },
       {
         "name": "Evan Mobley",
@@ -298,9 +291,9 @@
       {
         "name": "Ty Jerome",
         "pos": "Guard",
-        "st": "Day-To-Day",
+        "st": "Out",
         "detail": "Hamstring",
-        "returnDate": "2026-12-12"
+        "returnDate": "2027-01-03"
       },
       {
         "name": "Jerami Grant",
@@ -332,13 +325,6 @@
       }
     ],
     "MIA": [
-      {
-        "name": "Klay Thompson",
-        "pos": "Guard",
-        "st": "Day-To-Day",
-        "detail": "Ankle",
-        "returnDate": "2026-12-10"
-      },
       {
         "name": "Giannis Antetokounmpo",
         "pos": "Forward",
@@ -402,10 +388,10 @@
     ],
     "NOP": [
       {
-        "name": "Bennedict Mathurin",
-        "pos": "Guard",
+        "name": "DeAndre Jordan",
+        "pos": "Center",
         "st": "Day-To-Day",
-        "detail": "Foot",
+        "detail": "Illness",
         "returnDate": "2026-12-10"
       },
       {
@@ -413,6 +399,13 @@
         "pos": "Forward",
         "st": "Day-To-Day",
         "detail": "Achilles",
+        "returnDate": "2026-12-10"
+      },
+      {
+        "name": "Bennedict Mathurin",
+        "pos": "Guard",
+        "st": "Day-To-Day",
+        "detail": "Foot",
         "returnDate": "2026-12-10"
       },
       {
@@ -519,7 +512,7 @@
         "pos": "Forward",
         "st": "Out",
         "detail": "Hamstring",
-        "returnDate": "2026-12-10"
+        "returnDate": "2026-12-12"
       },
       {
         "name": "Adem Bona",
@@ -568,13 +561,6 @@
         "returnDate": "2026-12-12"
       },
       {
-        "name": "Yang Hansen",
-        "pos": "Center",
-        "st": "Out",
-        "detail": "Ankle",
-        "returnDate": "2026-12-11"
-      },
-      {
         "name": "Vit Krejci",
         "pos": "Guard",
         "st": "Out",
@@ -609,16 +595,16 @@
       {
         "name": "Luke Kornet",
         "pos": "Center",
-        "st": "Day-To-Day",
+        "st": "Out",
         "detail": "Personal",
-        "returnDate": "2026-12-11"
+        "returnDate": "2026-12-13"
       },
       {
-        "name": "Keldon Johnson",
+        "name": "Tobias Harris",
         "pos": "Forward",
-        "st": "Day-To-Day",
-        "detail": "Hamstring",
-        "returnDate": "2026-12-11"
+        "st": "Out",
+        "detail": "Calf",
+        "returnDate": "2026-12-13"
       },
       {
         "name": "Dylan Harper",
@@ -628,11 +614,18 @@
         "returnDate": "2026-12-11"
       },
       {
-        "name": "Tobias Harris",
+        "name": "Victor Wembanyama",
+        "pos": "Forward",
+        "st": "Day-To-Day",
+        "detail": "Knee",
+        "returnDate": "2026-12-11"
+      },
+      {
+        "name": "Keldon Johnson",
         "pos": "Forward",
         "st": "Out",
-        "detail": "Calf",
-        "returnDate": "2026-12-11"
+        "detail": "Hamstring",
+        "returnDate": "2027-01-01"
       },
       {
         "name": "Jayden Quaintance",
@@ -696,6 +689,13 @@
       }
     ],
     "WAS": [
+      {
+        "name": "AJ Dybantsa",
+        "pos": "Forward",
+        "st": "Day-To-Day",
+        "detail": "Illness",
+        "returnDate": "2026-12-10"
+      },
       {
         "name": "Tristan Vukcevic",
         "pos": "Forward",
