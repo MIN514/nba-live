@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T03:41:38.684718+00:00",
+  "updated_at": "2026-12-16T15:20:28.490048+00:00",
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "teams": {
     "ATL": [
@@ -204,6 +204,13 @@
     ],
     "GSW": [
       {
+        "name": "Stephen Curry",
+        "pos": "Guard",
+        "st": "Day-To-Day",
+        "detail": "Elbow",
+        "returnDate": "2026-12-16"
+      },
+      {
         "name": "Draymond Green",
         "pos": "Forward",
         "st": "Day-To-Day",
@@ -323,7 +330,7 @@
         "pos": "Center",
         "st": "Day-To-Day",
         "detail": "Toe",
-        "returnDate": "2026-12-15"
+        "returnDate": "2026-12-27"
       },
       {
         "name": "Ty Jerome",
@@ -364,6 +371,13 @@
       }
     ],
     "MIL": [
+      {
+        "name": "Kasparas Jakucionis",
+        "pos": "Guard",
+        "st": "Out",
+        "detail": "Not Injury Related",
+        "returnDate": "2026-12-18"
+      },
       {
         "name": "Nate Ament",
         "pos": "Forward",
@@ -651,17 +665,17 @@
     ],
     "SAS": [
       {
-        "name": "Dylan Harper",
-        "pos": "Guard",
-        "st": "Out",
-        "detail": "Ankle",
+        "name": "Luke Kornet",
+        "pos": "Center",
+        "st": "Day-To-Day",
+        "detail": "Personal",
         "returnDate": "2026-12-16"
       },
       {
-        "name": "Luke Kornet",
-        "pos": "Center",
-        "st": "Out",
-        "detail": "Personal",
+        "name": "Dylan Harper",
+        "pos": "Guard",
+        "st": "Day-To-Day",
+        "detail": "Ankle",
         "returnDate": "2026-12-16"
       },
       {
