@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T05:44:29.917087+00:00",
+  "updated_at": "2026-12-17T15:02:24.810808+00:00",
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "teams": {
     "ATL": [
@@ -41,24 +41,24 @@
     ],
     "BOS": [
       {
-        "name": "Payton Pritchard",
+        "name": "Derrick White",
         "pos": "Guard",
-        "st": "Out",
-        "detail": "Personal",
+        "st": "Day-To-Day",
+        "detail": "Rest",
         "returnDate": "2026-12-18"
       },
       {
         "name": "Paul George",
         "pos": "Forward",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Knee",
         "returnDate": "2026-12-18"
       },
       {
-        "name": "Derrick White",
+        "name": "Payton Pritchard",
         "pos": "Guard",
         "st": "Out",
-        "detail": "Rest",
+        "detail": "Personal",
         "returnDate": "2026-12-18"
       }
     ],
@@ -84,7 +84,7 @@
         "pos": "Guard",
         "st": "Out",
         "detail": "Hamstring",
-        "returnDate": "2026-12-18"
+        "returnDate": "2026-12-21"
       }
     ],
     "CHI": [
@@ -106,6 +106,13 @@
       }
     ],
     "DAL": [
+      {
+        "name": "Kyrie Irving",
+        "pos": "Guard",
+        "st": "Day-To-Day",
+        "detail": "Knee",
+        "returnDate": "2026-12-17"
+      },
       {
         "name": "P.J. Washington",
         "pos": "Forward",
@@ -306,7 +313,7 @@
       {
         "name": "Quinten Post",
         "pos": "Center",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Ankle",
         "returnDate": "2026-12-18"
       },
@@ -596,14 +603,14 @@
       {
         "name": "Koa Peat",
         "pos": "Forward",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Ankle",
         "returnDate": "2026-12-18"
       },
       {
         "name": "Collin Gillespie",
         "pos": "Guard",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Ankle",
         "returnDate": "2026-12-18"
       },
@@ -702,8 +709,15 @@
       {
         "name": "Jamison Battle",
         "pos": "Forward",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Back",
+        "returnDate": "2026-12-18"
+      },
+      {
+        "name": "Scottie Barnes",
+        "pos": "Forward",
+        "st": "Day-To-Day",
+        "detail": "Knee",
         "returnDate": "2026-12-18"
       },
       {
