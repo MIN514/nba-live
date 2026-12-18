@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T14:58:22.270503+00:00",
+  "updated_at": "2026-12-18T20:29:28.551341+00:00",
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "teams": {
     "ATL": [
@@ -64,10 +64,10 @@
     ],
     "BKN": [
       {
-        "name": "Moritz Wagner",
-        "pos": "Center",
-        "st": "Out",
-        "detail": "Knee",
+        "name": "Egor Demin",
+        "pos": "Guard",
+        "st": "Day-To-Day",
+        "detail": "Illness",
         "returnDate": "2026-12-18"
       },
       {
@@ -202,24 +202,24 @@
     ],
     "DET": [
       {
+        "name": "Javonte Green",
+        "pos": "Guard",
+        "st": "Out",
+        "detail": "Groin",
+        "returnDate": "2026-12-20"
+      },
+      {
         "name": "Paul Reed",
         "pos": "Forward",
         "st": "Out",
         "detail": "Ankle",
-        "returnDate": "2026-12-18"
+        "returnDate": "2026-12-20"
       },
       {
         "name": "Isaiah Joe",
         "pos": "Guard",
         "st": "Day-To-Day",
         "detail": "Illness",
-        "returnDate": "2026-12-18"
-      },
-      {
-        "name": "Javonte Green",
-        "pos": "Guard",
-        "st": "Out",
-        "detail": "Groin",
         "returnDate": "2026-12-18"
       },
       {
@@ -241,9 +241,9 @@
       {
         "name": "Draymond Green",
         "pos": "Forward",
-        "st": "Day-To-Day",
+        "st": "Out",
         "detail": "Abdomen",
-        "returnDate": "2026-12-18"
+        "returnDate": "2026-12-20"
       },
       {
         "name": "De'Anthony Melton",
@@ -294,9 +294,9 @@
       {
         "name": "Tyrese Haliburton",
         "pos": "Guard",
-        "st": "Day-To-Day",
+        "st": "Out",
         "detail": "Leg",
-        "returnDate": "2026-12-20"
+        "returnDate": "2027-01-02"
       },
       {
         "name": "Johnny Furphy",
@@ -417,8 +417,37 @@
         "returnDate": "2027-01-18"
       }
     ],
-    "MIA": [],
+    "MIA": [
+      {
+        "name": "Andrew Wiggins",
+        "pos": "Forward",
+        "st": "Out",
+        "detail": "Personal",
+        "returnDate": "2026-12-20"
+      },
+      {
+        "name": "Davion Mitchell",
+        "pos": "Guard",
+        "st": "Day-To-Day",
+        "detail": "Hamstring",
+        "returnDate": "2026-12-18"
+      }
+    ],
     "MIL": [
+      {
+        "name": "Nate Ament",
+        "pos": "Forward",
+        "st": "Out",
+        "detail": "Back",
+        "returnDate": "2026-12-20"
+      },
+      {
+        "name": "Caris LeVert",
+        "pos": "Guard",
+        "st": "Day-To-Day",
+        "detail": "Knee",
+        "returnDate": "2026-12-18"
+      },
       {
         "name": "Tyler Herro",
         "pos": "Guard",
@@ -427,25 +456,11 @@
         "returnDate": "2026-12-18"
       },
       {
-        "name": "Kyle Kuzma",
-        "pos": "Forward",
-        "st": "Out",
-        "detail": "Groin",
-        "returnDate": "2026-12-18"
-      },
-      {
         "name": "Jaime Jaquez Jr.",
         "pos": "Forward",
         "st": "Out",
         "detail": "Ankle",
         "returnDate": "2026-12-20"
-      },
-      {
-        "name": "Nate Ament",
-        "pos": "Forward",
-        "st": "Day-To-Day",
-        "detail": "Back",
-        "returnDate": "2026-12-18"
       },
       {
         "name": "Myles Turner",
@@ -461,21 +476,7 @@
         "pos": "Guard",
         "st": "Out",
         "detail": "Wrist",
-        "returnDate": "2026-12-18"
-      },
-      {
-        "name": "Jonathan Kuminga",
-        "pos": "Forward",
-        "st": "Day-To-Day",
-        "detail": "Ankle",
-        "returnDate": "2026-12-18"
-      },
-      {
-        "name": "Bones Hyland",
-        "pos": "Guard",
-        "st": "Day-To-Day",
-        "detail": "Lower Leg",
-        "returnDate": "2026-12-18"
+        "returnDate": "2026-12-21"
       },
       {
         "name": "Joan Beringer",
@@ -501,6 +502,13 @@
     ],
     "NOP": [
       {
+        "name": "Bryce McGowens",
+        "pos": "Guard",
+        "st": "Out",
+        "detail": "Illness",
+        "returnDate": "2026-12-20"
+      },
+      {
         "name": "Bennedict Mathurin",
         "pos": "Guard",
         "st": "Out",
@@ -515,13 +523,6 @@
         "returnDate": "2026-12-26"
       },
       {
-        "name": "Bryce McGowens",
-        "pos": "Guard",
-        "st": "Day-To-Day",
-        "detail": "Illness",
-        "returnDate": "2026-12-18"
-      },
-      {
         "name": "AJ Johnson",
         "pos": "Guard",
         "st": "Day-To-Day",
@@ -533,9 +534,16 @@
       {
         "name": "Mohamed Diawara",
         "pos": "Forward",
-        "st": "Day-To-Day",
+        "st": "Out",
         "detail": "Calf",
-        "returnDate": "2026-12-18"
+        "returnDate": "2026-12-21"
+      },
+      {
+        "name": "Miles McBride",
+        "pos": "Guard",
+        "st": "Out",
+        "detail": "Groin",
+        "returnDate": "2026-12-21"
       },
       {
         "name": "Jordan Clarkson",
@@ -543,13 +551,6 @@
         "st": "Out",
         "detail": "Foot",
         "returnDate": "2026-12-23"
-      },
-      {
-        "name": "Miles McBride",
-        "pos": "Guard",
-        "st": "Out",
-        "detail": "Groin",
-        "returnDate": "2026-12-18"
       }
     ],
     "OKC": [
@@ -590,6 +591,13 @@
       }
     ],
     "ORL": [
+      {
+        "name": "Wendell Carter Jr.",
+        "pos": "Center",
+        "st": "Day-To-Day",
+        "detail": "Ankle",
+        "returnDate": "2026-12-18"
+      },
       {
         "name": "Noah Penda",
         "pos": "Forward",
@@ -648,7 +656,7 @@
         "pos": "Guard",
         "st": "Out",
         "detail": "Back",
-        "returnDate": "2026-12-20"
+        "returnDate": "2026-12-18"
       },
       {
         "name": "Koa Peat",
@@ -809,6 +817,13 @@
       }
     ],
     "WAS": [
+      {
+        "name": "Alex Sarr",
+        "pos": "Center",
+        "st": "Day-To-Day",
+        "detail": "Illness",
+        "returnDate": "2026-12-18"
+      },
       {
         "name": "Tristan Vukcevic",
         "pos": "Forward",
