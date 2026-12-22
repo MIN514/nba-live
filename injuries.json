@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T11:28:44.730589+00:00",
+  "updated_at": "2026-12-22T19:14:48.018675+00:00",
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "teams": {
     "ATL": [
@@ -59,21 +59,21 @@
       {
         "name": "Day'Ron Sharpe",
         "pos": "Center",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Hip",
-        "returnDate": "2026-12-23"
-      },
-      {
-        "name": "Mikel Brown Jr.",
-        "pos": "Guard",
-        "st": "Out",
-        "detail": "Rest",
         "returnDate": "2026-12-23"
       },
       {
         "name": "Trey Murphy III",
         "pos": "Forward",
-        "st": "Out",
+        "st": "Day-To-Day",
+        "detail": "Rest",
+        "returnDate": "2026-12-23"
+      },
+      {
+        "name": "Mikel Brown Jr.",
+        "pos": "Guard",
+        "st": "Day-To-Day",
         "detail": "Rest",
         "returnDate": "2026-12-23"
       },
@@ -98,7 +98,7 @@
       {
         "name": "Jalen Smith",
         "pos": "Forward",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Calf",
         "returnDate": "2026-12-23"
       },
@@ -114,7 +114,7 @@
       {
         "name": "Peyton Watson",
         "pos": "Guard",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Back",
         "returnDate": "2026-12-23"
       },
@@ -181,12 +181,19 @@
       {
         "name": "Trevon Brazile",
         "pos": "Forward",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Thumb",
         "returnDate": "2026-12-23"
       }
     ],
     "DET": [
+      {
+        "name": "John Collins",
+        "pos": "Forward",
+        "st": "Day-To-Day",
+        "detail": "Hamstring",
+        "returnDate": "2026-12-22"
+      },
       {
         "name": "Jalen Duren",
         "pos": "Center",
@@ -210,6 +217,13 @@
       }
     ],
     "GSW": [
+      {
+        "name": "Stephen Curry",
+        "pos": "Guard",
+        "st": "Day-To-Day",
+        "detail": "Elbow",
+        "returnDate": "2026-12-22"
+      },
       {
         "name": "Gary Payton II",
         "pos": "Guard",
@@ -262,33 +276,26 @@
     ],
     "HOU": [
       {
-        "name": "Steven Adams",
-        "pos": "Center",
-        "st": "Day-To-Day",
-        "detail": "Back",
-        "returnDate": "2026-12-23"
-      },
-      {
         "name": "Jabari Smith Jr.",
         "pos": "Forward",
-        "st": "Day-To-Day",
+        "st": "Out",
         "detail": "Ankle",
-        "returnDate": "2026-12-23"
+        "returnDate": "2026-12-27"
       }
     ],
     "IND": [
       {
-        "name": "T.J. McConnell",
+        "name": "Braden Smith",
         "pos": "Guard",
-        "st": "Out",
-        "detail": "Hamstring",
+        "st": "Day-To-Day",
+        "detail": "Illness",
         "returnDate": "2026-12-23"
       },
       {
-        "name": "Braden Smith",
+        "name": "T.J. McConnell",
         "pos": "Guard",
-        "st": "Out",
-        "detail": "Illness",
+        "st": "Day-To-Day",
+        "detail": "Hamstring",
         "returnDate": "2026-12-23"
       },
       {
@@ -315,17 +322,17 @@
     ],
     "LAC": [
       {
-        "name": "Isaiah Jackson",
-        "pos": "Forward",
-        "st": "Out",
-        "detail": "Illness",
+        "name": "Darius Garland",
+        "pos": "Guard",
+        "st": "Day-To-Day",
+        "detail": "Rest",
         "returnDate": "2026-12-23"
       },
       {
-        "name": "Darius Garland",
-        "pos": "Guard",
-        "st": "Out",
-        "detail": "Rest",
+        "name": "Isaiah Jackson",
+        "pos": "Forward",
+        "st": "Day-To-Day",
+        "detail": "Illness",
         "returnDate": "2026-12-23"
       },
       {
@@ -347,7 +354,7 @@
       {
         "name": "Adou Thiero",
         "pos": "Forward",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Face",
         "returnDate": "2026-12-23"
       }
@@ -379,7 +386,7 @@
         "pos": "Center",
         "st": "Day-To-Day",
         "detail": "Toe",
-        "returnDate": "2026-12-21"
+        "returnDate": "2026-12-27"
       },
       {
         "name": "Ty Jerome",
@@ -445,7 +452,7 @@
       {
         "name": "Bones Hyland",
         "pos": "Guard",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Ankle",
         "returnDate": "2026-12-23"
       },
@@ -489,9 +496,16 @@
     ],
     "NYK": [
       {
+        "name": "Landry Shamet",
+        "pos": "Guard",
+        "st": "Day-To-Day",
+        "detail": "Calf",
+        "returnDate": "2026-12-23"
+      },
+      {
         "name": "Jalen Brunson",
         "pos": "Guard",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Wrist",
         "returnDate": "2026-12-23"
       },
@@ -500,13 +514,6 @@
         "pos": "Guard",
         "st": "Out",
         "detail": "Groin",
-        "returnDate": "2026-12-23"
-      },
-      {
-        "name": "Landry Shamet",
-        "pos": "Guard",
-        "st": "Out",
-        "detail": "Calf",
         "returnDate": "2026-12-23"
       },
       {
@@ -521,7 +528,7 @@
         "pos": "Guard",
         "st": "Out",
         "detail": "Foot",
-        "returnDate": "2026-12-23"
+        "returnDate": "2026-12-25"
       }
     ],
     "OKC": [
@@ -623,7 +630,7 @@
       {
         "name": "Rayan Rupert",
         "pos": "Guard",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Personal",
         "returnDate": "2026-12-23"
       },
@@ -644,6 +651,13 @@
     ],
     "PHX": [
       {
+        "name": "Dillon Brooks",
+        "pos": "Forward",
+        "st": "Day-To-Day",
+        "detail": "Knee",
+        "returnDate": "2026-12-23"
+      },
+      {
         "name": "Collin Gillespie",
         "pos": "Guard",
         "st": "Out",
@@ -658,13 +672,6 @@
         "returnDate": "2026-12-23"
       },
       {
-        "name": "Dillon Brooks",
-        "pos": "Forward",
-        "st": "Out",
-        "detail": "Knee",
-        "returnDate": "2026-12-23"
-      },
-      {
         "name": "Mark Williams",
         "pos": "Center",
         "st": "Out",
@@ -674,17 +681,17 @@
     ],
     "POR": [
       {
+        "name": "Ja Morant",
+        "pos": "Guard",
+        "st": "Day-To-Day",
+        "detail": "Nose",
+        "returnDate": "2026-12-23"
+      },
+      {
         "name": "Robert Williams III",
         "pos": "Center",
         "st": "Day-To-Day",
         "detail": "Knee",
-        "returnDate": "2026-12-21"
-      },
-      {
-        "name": "Ja Morant",
-        "pos": "Guard",
-        "st": "Out",
-        "detail": "Nose",
         "returnDate": "2026-12-23"
       },
       {
@@ -727,16 +734,23 @@
     ],
     "SAS": [
       {
+        "name": "Maliq Brown",
+        "pos": "Forward",
+        "st": "Day-To-Day",
+        "detail": "Lower Leg",
+        "returnDate": "2026-12-27"
+      },
+      {
         "name": "Devin Vassell",
         "pos": "Guard",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Hip",
         "returnDate": "2026-12-23"
       },
       {
         "name": "Victor Wembanyama",
         "pos": "Forward",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Rest",
         "returnDate": "2026-12-23"
       },
@@ -794,18 +808,18 @@
     ],
     "UTA": [
       {
-        "name": "Darryn Peterson",
-        "pos": "Guard",
-        "st": "Out",
-        "detail": "Groin",
-        "returnDate": "2026-12-23"
-      },
-      {
         "name": "Josh Green",
         "pos": "Guard",
         "st": "Out",
         "detail": "Ankle",
-        "returnDate": "2026-12-23"
+        "returnDate": "2026-12-26"
+      },
+      {
+        "name": "Darryn Peterson",
+        "pos": "Guard",
+        "st": "Out",
+        "detail": "Groin",
+        "returnDate": "2026-12-26"
       }
     ],
     "WAS": [
