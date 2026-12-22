@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T02:06:30.087491+00:00",
+  "updated_at": "2026-12-22T11:28:44.730589+00:00",
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "teams": {
     "ATL": [
@@ -278,18 +278,11 @@
     ],
     "IND": [
       {
-        "name": "Johnny Furphy",
-        "pos": "Guard",
-        "st": "Day-To-Day",
-        "detail": "Knee",
-        "returnDate": "2026-12-21"
-      },
-      {
         "name": "T.J. McConnell",
         "pos": "Guard",
-        "st": "Day-To-Day",
+        "st": "Out",
         "detail": "Hamstring",
-        "returnDate": "2026-12-21"
+        "returnDate": "2026-12-23"
       },
       {
         "name": "Braden Smith",
@@ -360,6 +353,13 @@
       }
     ],
     "MEM": [
+      {
+        "name": "Jaylen Wells",
+        "pos": "Forward",
+        "st": "Day-To-Day",
+        "detail": "Neck",
+        "returnDate": "2026-12-23"
+      },
       {
         "name": "Karim Lopez",
         "pos": "Forward",
@@ -679,6 +679,13 @@
         "st": "Day-To-Day",
         "detail": "Knee",
         "returnDate": "2026-12-21"
+      },
+      {
+        "name": "Ja Morant",
+        "pos": "Guard",
+        "st": "Out",
+        "detail": "Nose",
+        "returnDate": "2026-12-23"
       },
       {
         "name": "Damian Lillard",
