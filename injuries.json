@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T15:39:50.918028+00:00",
+  "updated_at": "2026-12-24T21:15:50.489533+00:00",
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "teams": {
     "ATL": [
@@ -52,7 +52,7 @@
         "pos": "Forward",
         "st": "Out",
         "detail": "Teeth",
-        "returnDate": "2026-12-25"
+        "returnDate": "2026-12-28"
       }
     ],
     "BKN": [
@@ -294,6 +294,13 @@
     ],
     "LAC": [
       {
+        "name": "Darius Garland",
+        "pos": "Guard",
+        "st": "Day-To-Day",
+        "detail": "Ankle",
+        "returnDate": "2026-12-26"
+      },
+      {
         "name": "Keaton Wagler",
         "pos": "Guard",
         "st": "Out",
@@ -415,25 +422,18 @@
     ],
     "MIN": [
       {
-        "name": "Terrence Shannon Jr.",
-        "pos": "Guard",
-        "st": "Out",
-        "detail": "Wrist",
-        "returnDate": "2026-12-25"
-      },
-      {
         "name": "Anthony Edwards",
         "pos": "Guard",
         "st": "Out",
         "detail": "Knee",
-        "returnDate": "2026-12-28"
+        "returnDate": "2027-01-18"
       },
       {
-        "name": "Donte DiVincenzo",
+        "name": "Terrence Shannon Jr.",
         "pos": "Guard",
-        "st": "Out",
-        "detail": "Achilles",
-        "returnDate": "2027-01-03"
+        "st": "Day-To-Day",
+        "detail": "Wrist",
+        "returnDate": "2026-12-25"
       },
       {
         "name": "Joan Beringer",
@@ -493,7 +493,7 @@
         "pos": "Guard",
         "st": "Out",
         "detail": "Foot",
-        "returnDate": "2026-12-25"
+        "returnDate": "2026-12-27"
       }
     ],
     "OKC": [
@@ -509,7 +509,7 @@
         "pos": "Guard",
         "st": "Out",
         "detail": "Ankle",
-        "returnDate": "2026-12-25"
+        "returnDate": "2026-12-27"
       },
       {
         "name": "Ajay Mitchell",
@@ -602,7 +602,7 @@
       {
         "name": "LeBron James",
         "pos": "Forward",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Back",
         "returnDate": "2026-12-25"
       },
