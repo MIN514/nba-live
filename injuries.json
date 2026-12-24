@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T00:15:14.497495+00:00",
+  "updated_at": "2026-12-24T06:05:00.009901+00:00",
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "teams": {
     "ATL": [
@@ -66,6 +66,20 @@
     ],
     "CHA": [
       {
+        "name": "Coby White",
+        "pos": "Guard",
+        "st": "Day-To-Day",
+        "detail": "Groin",
+        "returnDate": "2026-12-26"
+      },
+      {
+        "name": "Grayson Allen",
+        "pos": "Guard",
+        "st": "Day-To-Day",
+        "detail": "Knee",
+        "returnDate": "2026-12-26"
+      },
+      {
         "name": "Moussa Diabate",
         "pos": "Forward",
         "st": "Out",
@@ -128,6 +142,20 @@
     ],
     "DAL": [
       {
+        "name": "Tarik Biberovic",
+        "pos": "Forward",
+        "st": "Out",
+        "detail": "Heel",
+        "returnDate": "2026-12-26"
+      },
+      {
+        "name": "Naji Marshall",
+        "pos": "Forward",
+        "st": "Out",
+        "detail": "Shoulder",
+        "returnDate": "2026-12-26"
+      },
+      {
         "name": "Tobi Lawal",
         "pos": "Forward",
         "st": "Out",
@@ -135,25 +163,11 @@
         "returnDate": "2026-12-26"
       },
       {
-        "name": "Tarik Biberovic",
-        "pos": "Forward",
-        "st": "Out",
-        "detail": "Heel",
-        "returnDate": "2026-12-23"
-      },
-      {
         "name": "Jett Howard",
         "pos": "Guard",
         "st": "Out",
         "detail": "Knee",
         "returnDate": "2026-12-29"
-      },
-      {
-        "name": "Naji Marshall",
-        "pos": "Forward",
-        "st": "Day-To-Day",
-        "detail": "Shoulder",
-        "returnDate": "2026-12-23"
       },
       {
         "name": "Kyrie Irving",
@@ -211,32 +225,11 @@
     ],
     "GSW": [
       {
-        "name": "Charles Bassey",
-        "pos": "Center",
-        "st": "Day-To-Day",
-        "detail": "Illness",
-        "returnDate": "2026-12-23"
-      },
-      {
         "name": "De'Anthony Melton",
         "pos": "Guard",
         "st": "Out",
         "detail": "Knee",
         "returnDate": "2026-12-25"
-      },
-      {
-        "name": "Draymond Green",
-        "pos": "Forward",
-        "st": "Out",
-        "detail": "Abdomen",
-        "returnDate": "2026-12-23"
-      },
-      {
-        "name": "Stephen Curry",
-        "pos": "Guard",
-        "st": "Day-To-Day",
-        "detail": "Elbow",
-        "returnDate": "2026-12-23"
       },
       {
         "name": "Moses Moody",
@@ -271,39 +264,11 @@
     ],
     "IND": [
       {
-        "name": "Kelly Oubre Jr.",
-        "pos": "Guard",
-        "st": "Day-To-Day",
-        "detail": "Illness",
-        "returnDate": "2026-12-23"
-      },
-      {
-        "name": "T.J. McConnell",
-        "pos": "Guard",
-        "st": "Day-To-Day",
-        "detail": "Hamstring",
-        "returnDate": "2026-12-23"
-      },
-      {
-        "name": "Johnny Furphy",
-        "pos": "Guard",
-        "st": "Day-To-Day",
-        "detail": "Knee",
-        "returnDate": "2026-12-23"
-      },
-      {
         "name": "Braden Smith",
         "pos": "Guard",
-        "st": "Day-To-Day",
+        "st": "Out",
         "detail": "Illness",
-        "returnDate": "2026-12-23"
-      },
-      {
-        "name": "Ivica Zubac",
-        "pos": "Center",
-        "st": "Day-To-Day",
-        "detail": "Ankle",
-        "returnDate": "2026-12-23"
+        "returnDate": "2026-12-26"
       },
       {
         "name": "Tyrese Haliburton",
@@ -329,17 +294,17 @@
     ],
     "LAC": [
       {
-        "name": "Isaiah Jackson",
-        "pos": "Forward",
-        "st": "Out",
-        "detail": "Illness",
-        "returnDate": "2026-12-26"
-      },
-      {
         "name": "Keaton Wagler",
         "pos": "Guard",
         "st": "Out",
         "detail": "Groin",
+        "returnDate": "2026-12-26"
+      },
+      {
+        "name": "Isaiah Jackson",
+        "pos": "Forward",
+        "st": "Out",
+        "detail": "Illness",
         "returnDate": "2026-12-26"
       },
       {
@@ -359,10 +324,10 @@
     ],
     "LAL": [
       {
-        "name": "Adou Thiero",
-        "pos": "Forward",
+        "name": "Luka Doncic",
+        "pos": "Guard",
         "st": "Day-To-Day",
-        "detail": "Face",
+        "detail": "Quadriceps",
         "returnDate": "2026-12-23"
       }
     ],
@@ -455,13 +420,6 @@
         "st": "Out",
         "detail": "Wrist",
         "returnDate": "2026-12-25"
-      },
-      {
-        "name": "Bones Hyland",
-        "pos": "Guard",
-        "st": "Day-To-Day",
-        "detail": "Hyland (ankle) is questionable for Wednesday's game in Milwaukee.",
-        "returnDate": ""
       },
       {
         "name": "Anthony Edwards",
@@ -665,32 +623,25 @@
     ],
     "PHX": [
       {
-        "name": "Miles Bridges",
-        "pos": "Forward",
-        "st": "Day-To-Day",
-        "detail": "Foot",
-        "returnDate": "2026-12-23"
-      },
-      {
         "name": "Dillon Brooks",
         "pos": "Forward",
         "st": "Out",
         "detail": "Knee",
-        "returnDate": "2026-12-26"
+        "returnDate": "2026-12-30"
       },
       {
         "name": "Koa Peat",
         "pos": "Forward",
         "st": "Out",
         "detail": "Ankle",
-        "returnDate": "2026-12-26"
+        "returnDate": "2026-12-30"
       },
       {
         "name": "Collin Gillespie",
         "pos": "Guard",
         "st": "Out",
         "detail": "Ankle",
-        "returnDate": "2026-12-23"
+        "returnDate": "2026-12-26"
       },
       {
         "name": "Mark Williams",
@@ -732,14 +683,14 @@
     ],
     "SAC": [
       {
-        "name": "Leaky Black",
+        "name": "Keegan Murray",
         "pos": "Forward",
         "st": "Out",
         "detail": "Ankle",
-        "returnDate": "2026-12-27"
+        "returnDate": "2026-12-31"
       },
       {
-        "name": "Keegan Murray",
+        "name": "Leaky Black",
         "pos": "Forward",
         "st": "Out",
         "detail": "Ankle",
