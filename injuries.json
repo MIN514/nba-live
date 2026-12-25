@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T21:15:50.489533+00:00",
+  "updated_at": "2026-12-25T05:52:46.473043+00:00",
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "teams": {
     "ATL": [
@@ -193,11 +193,25 @@
     ],
     "DEN": [
       {
+        "name": "Spencer Jones",
+        "pos": "Forward",
+        "st": "Out",
+        "detail": "Thumb",
+        "returnDate": "2026-12-27"
+      },
+      {
         "name": "Trevon Brazile",
         "pos": "Forward",
         "st": "Out",
         "detail": "Thumb",
-        "returnDate": "2026-12-25"
+        "returnDate": "2026-12-27"
+      },
+      {
+        "name": "DeMar DeRozan",
+        "pos": "Guard",
+        "st": "Out",
+        "detail": "Personal",
+        "returnDate": "2027-01-02"
       }
     ],
     "DET": [
@@ -229,6 +243,20 @@
         "pos": "Guard",
         "st": "Out",
         "detail": "Knee",
+        "returnDate": "2026-12-27"
+      },
+      {
+        "name": "Draymond Green",
+        "pos": "Forward",
+        "st": "Out",
+        "detail": "Abdomen",
+        "returnDate": "2026-12-25"
+      },
+      {
+        "name": "Stephen Curry",
+        "pos": "Guard",
+        "st": "Day-To-Day",
+        "detail": "Elbow",
         "returnDate": "2026-12-25"
       },
       {
@@ -333,9 +361,9 @@
       {
         "name": "Luka Doncic",
         "pos": "Guard",
-        "st": "Day-To-Day",
+        "st": "Out",
         "detail": "Quadriceps",
-        "returnDate": "2026-12-25"
+        "returnDate": "2026-12-27"
       }
     ],
     "MEM": [
@@ -422,18 +450,25 @@
     ],
     "MIN": [
       {
-        "name": "Anthony Edwards",
+        "name": "Donte DiVincenzo",
         "pos": "Guard",
         "st": "Out",
-        "detail": "Knee",
-        "returnDate": "2027-01-18"
+        "detail": "Achilles",
+        "returnDate": "2026-12-25"
       },
       {
         "name": "Terrence Shannon Jr.",
         "pos": "Guard",
-        "st": "Day-To-Day",
+        "st": "Out",
         "detail": "Wrist",
-        "returnDate": "2026-12-25"
+        "returnDate": "2026-12-27"
+      },
+      {
+        "name": "Bones Hyland",
+        "pos": "Guard",
+        "st": "Out",
+        "detail": "Ankle",
+        "returnDate": "2026-12-27"
       },
       {
         "name": "Joan Beringer",
@@ -441,6 +476,20 @@
         "st": "Out",
         "detail": "Knee",
         "returnDate": "2026-12-27"
+      },
+      {
+        "name": "Jonathan Kuminga",
+        "pos": "Forward",
+        "st": "Day-To-Day",
+        "detail": "Foot",
+        "returnDate": "2026-12-25"
+      },
+      {
+        "name": "Anthony Edwards",
+        "pos": "Guard",
+        "st": "Out",
+        "detail": "Knee",
+        "returnDate": "2027-01-18"
       }
     ],
     "NOP": [
@@ -472,18 +521,11 @@
         "pos": "Guard",
         "st": "Out",
         "detail": "Groin",
-        "returnDate": "2026-12-25"
+        "returnDate": "2026-12-27"
       },
       {
         "name": "Landry Shamet",
         "pos": "Guard",
-        "st": "Out",
-        "detail": "Calf",
-        "returnDate": "2026-12-25"
-      },
-      {
-        "name": "Mohamed Diawara",
-        "pos": "Forward",
         "st": "Out",
         "detail": "Calf",
         "returnDate": "2026-12-27"
@@ -493,6 +535,13 @@
         "pos": "Guard",
         "st": "Out",
         "detail": "Foot",
+        "returnDate": "2026-12-25"
+      },
+      {
+        "name": "Mohamed Diawara",
+        "pos": "Forward",
+        "st": "Out",
+        "detail": "Calf",
         "returnDate": "2026-12-27"
       }
     ],
@@ -502,13 +551,6 @@
         "pos": "Forward",
         "st": "Out",
         "detail": "Illness",
-        "returnDate": "2026-12-25"
-      },
-      {
-        "name": "Alex Caruso",
-        "pos": "Guard",
-        "st": "Out",
-        "detail": "Ankle",
         "returnDate": "2026-12-27"
       },
       {
@@ -599,6 +641,13 @@
       }
     ],
     "PHI": [
+      {
+        "name": "Adem Bona",
+        "pos": "Center",
+        "st": "Day-To-Day",
+        "detail": "Hamstring",
+        "returnDate": "2026-12-25"
+      },
       {
         "name": "LeBron James",
         "pos": "Forward",
