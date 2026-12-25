@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T05:52:46.473043+00:00",
+  "updated_at": "2026-12-25T15:40:59.013056+00:00",
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "teams": {
     "ATL": [
@@ -529,13 +529,6 @@
         "st": "Out",
         "detail": "Calf",
         "returnDate": "2026-12-27"
-      },
-      {
-        "name": "Jordan Clarkson",
-        "pos": "Guard",
-        "st": "Out",
-        "detail": "Foot",
-        "returnDate": "2026-12-25"
       },
       {
         "name": "Mohamed Diawara",
