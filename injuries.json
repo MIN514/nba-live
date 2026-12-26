@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T14:52:44.058337+00:00",
+  "updated_at": "2026-12-26T20:05:57.405432+00:00",
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "teams": {
     "ATL": [
@@ -50,7 +50,7 @@
       {
         "name": "Amari Williams",
         "pos": "Forward",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Teeth",
         "returnDate": "2026-12-28"
       }
@@ -70,6 +70,13 @@
         "pos": "Guard",
         "st": "Out",
         "detail": "Groin",
+        "returnDate": "2026-12-29"
+      },
+      {
+        "name": "Grayson Allen",
+        "pos": "Guard",
+        "st": "Out",
+        "detail": "Knee",
         "returnDate": "2026-12-27"
       },
       {
@@ -78,13 +85,6 @@
         "st": "Out",
         "detail": "Concussion",
         "returnDate": "2026-12-27"
-      },
-      {
-        "name": "Grayson Allen",
-        "pos": "Guard",
-        "st": "Day-To-Day",
-        "detail": "Knee",
-        "returnDate": "2026-12-26"
       },
       {
         "name": "Kon Knueppel",
@@ -96,17 +96,24 @@
     ],
     "CHI": [
       {
-        "name": "Caleb Wilson",
+        "name": "Noa Essengue",
         "pos": "Forward",
-        "st": "Out",
-        "detail": "Hand",
+        "st": "Day-To-Day",
+        "detail": "Hip",
         "returnDate": "2026-12-26"
       },
       {
         "name": "Patrick Williams",
         "pos": "Forward",
-        "st": "Day-To-Day",
+        "st": "Out",
         "detail": "Hamstring",
+        "returnDate": "2026-12-29"
+      },
+      {
+        "name": "Caleb Wilson",
+        "pos": "Forward",
+        "st": "Out",
+        "detail": "Hand",
         "returnDate": "2026-12-26"
       },
       {
@@ -115,13 +122,6 @@
         "st": "Out",
         "detail": "Calf",
         "returnDate": "2026-12-29"
-      },
-      {
-        "name": "Noa Essengue",
-        "pos": "Forward",
-        "st": "Day-To-Day",
-        "detail": "Hip",
-        "returnDate": "2026-12-26"
       }
     ],
     "CLE": [
@@ -142,17 +142,17 @@
     ],
     "DAL": [
       {
-        "name": "Tobi Lawal",
-        "pos": "Forward",
-        "st": "Day-To-Day",
-        "detail": "Ankle",
-        "returnDate": "2026-12-26"
-      },
-      {
         "name": "Tarik Biberovic",
         "pos": "Forward",
         "st": "Out",
         "detail": "Heel",
+        "returnDate": "2026-12-26"
+      },
+      {
+        "name": "Tobi Lawal",
+        "pos": "Forward",
+        "st": "Day-To-Day",
+        "detail": "Ankle",
         "returnDate": "2026-12-26"
       },
       {
@@ -195,7 +195,7 @@
       {
         "name": "Rui Hachimura",
         "pos": "Forward",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Illness",
         "returnDate": "2026-12-27"
       },
@@ -278,7 +278,7 @@
       {
         "name": "Jabari Smith Jr.",
         "pos": "Forward",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Ankle",
         "returnDate": "2026-12-27"
       }
@@ -340,7 +340,7 @@
       {
         "name": "Luka Doncic",
         "pos": "Guard",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Quadriceps",
         "returnDate": "2026-12-27"
       }
@@ -394,7 +394,7 @@
       {
         "name": "Nate Ament",
         "pos": "Forward",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Back",
         "returnDate": "2026-12-27"
       },
@@ -471,22 +471,7 @@
         "returnDate": "2027-01-18"
       }
     ],
-    "NOP": [
-      {
-        "name": "Karlo Matkovic",
-        "pos": "Forward",
-        "st": "Out",
-        "detail": "Achilles",
-        "returnDate": "2026-12-26"
-      },
-      {
-        "name": "Bennedict Mathurin",
-        "pos": "Guard",
-        "st": "Out",
-        "detail": "Foot",
-        "returnDate": "2026-12-26"
-      }
-    ],
+    "NOP": [],
     "NYK": [
       {
         "name": "Miles McBride",
@@ -558,9 +543,9 @@
       {
         "name": "Jase Richardson",
         "pos": "Guard",
-        "st": "Day-To-Day",
+        "st": "Out",
         "detail": "Concussion",
-        "returnDate": "2026-12-26"
+        "returnDate": "2026-12-27"
       },
       {
         "name": "Franz Wagner",
@@ -676,18 +661,18 @@
     ],
     "SAC": [
       {
+        "name": "Leaky Black",
+        "pos": "Forward",
+        "st": "Day-To-Day",
+        "detail": "Ankle",
+        "returnDate": "2026-12-27"
+      },
+      {
         "name": "Keegan Murray",
         "pos": "Forward",
         "st": "Out",
         "detail": "Ankle",
         "returnDate": "2026-12-31"
-      },
-      {
-        "name": "Leaky Black",
-        "pos": "Forward",
-        "st": "Out",
-        "detail": "Ankle",
-        "returnDate": "2026-12-27"
       },
       {
         "name": "Ben Simmons",
@@ -796,18 +781,18 @@
     ],
     "WAS": [
       {
-        "name": "Anthony Davis",
-        "pos": "Forward",
-        "st": "Day-To-Day",
-        "detail": "Back",
-        "returnDate": "2026-12-26"
-      },
-      {
         "name": "Kyshawn George",
         "pos": "Forward",
-        "st": "Day-To-Day",
+        "st": "Out",
         "detail": "Groin",
-        "returnDate": "2026-12-26"
+        "returnDate": "2026-12-27"
+      },
+      {
+        "name": "Anthony Davis",
+        "pos": "Forward",
+        "st": "Out",
+        "detail": "Back",
+        "returnDate": "2026-12-27"
       },
       {
         "name": "Tristan Vukcevic",
