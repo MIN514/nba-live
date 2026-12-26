@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T05:45:23.290224+00:00",
+  "updated_at": "2026-12-26T14:52:44.058337+00:00",
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "teams": {
     "ATL": [
@@ -245,13 +245,6 @@
       }
     ],
     "GSW": [
-      {
-        "name": "Draymond Green",
-        "pos": "Forward",
-        "st": "Out",
-        "detail": "Green (undisclosed) returned to Friday's game against Denver, Kenzo Fukuda of ClutchPoints.com reports.",
-        "returnDate": ""
-      },
       {
         "name": "De'Anthony Melton",
         "pos": "Guard",
