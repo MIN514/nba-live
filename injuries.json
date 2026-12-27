@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T23:38:18.352227+00:00",
+  "updated_at": "2026-12-27T05:36:51.853743+00:00",
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "teams": {
     "ATL": [
@@ -96,31 +96,17 @@
     ],
     "CHI": [
       {
-        "name": "Noa Essengue",
+        "name": "Jalen Smith",
         "pos": "Forward",
-        "st": "Day-To-Day",
-        "detail": "Hip",
-        "returnDate": "2026-12-26"
+        "st": "Out",
+        "detail": "Calf",
+        "returnDate": "2027-01-04"
       },
       {
         "name": "Patrick Williams",
         "pos": "Forward",
         "st": "Out",
         "detail": "Hamstring",
-        "returnDate": "2026-12-29"
-      },
-      {
-        "name": "Caleb Wilson",
-        "pos": "Forward",
-        "st": "Out",
-        "detail": "Wilson (hand) has been upgraded to probable for Saturday's game against the Pistons.",
-        "returnDate": ""
-      },
-      {
-        "name": "Jalen Smith",
-        "pos": "Forward",
-        "st": "Out",
-        "detail": "Calf",
         "returnDate": "2026-12-29"
       }
     ],
@@ -144,9 +130,9 @@
       {
         "name": "Tobi Lawal",
         "pos": "Forward",
-        "st": "Day-To-Day",
+        "st": "Out",
         "detail": "Ankle",
-        "returnDate": "2026-12-26"
+        "returnDate": "2026-12-29"
       },
       {
         "name": "Kyrie Irving",
@@ -179,6 +165,13 @@
     ],
     "DEN": [
       {
+        "name": "Trevon Brazile",
+        "pos": "Forward",
+        "st": "Out",
+        "detail": "Thumb",
+        "returnDate": "2026-12-28"
+      },
+      {
         "name": "Rui Hachimura",
         "pos": "Forward",
         "st": "Day-To-Day",
@@ -193,13 +186,6 @@
         "returnDate": "2026-12-27"
       },
       {
-        "name": "Trevon Brazile",
-        "pos": "Forward",
-        "st": "Out",
-        "detail": "Thumb",
-        "returnDate": "2026-12-27"
-      },
-      {
         "name": "DeMar DeRozan",
         "pos": "Guard",
         "st": "Out",
@@ -208,6 +194,13 @@
       }
     ],
     "DET": [
+      {
+        "name": "John Collins",
+        "pos": "Forward",
+        "st": "Out",
+        "detail": "Ankle",
+        "returnDate": "2026-12-27"
+      },
       {
         "name": "Cade Cunningham",
         "pos": "Guard",
@@ -236,6 +229,13 @@
         "pos": "Guard",
         "st": "Out",
         "detail": "Knee",
+        "returnDate": "2026-12-28"
+      },
+      {
+        "name": "Stephen Curry",
+        "pos": "Guard",
+        "st": "Day-To-Day",
+        "detail": "Elbow",
         "returnDate": "2026-12-27"
       },
       {
@@ -323,6 +323,13 @@
       }
     ],
     "LAL": [
+      {
+        "name": "Cameron Carr",
+        "pos": "Guard",
+        "st": "Day-To-Day",
+        "detail": "Hip",
+        "returnDate": "2026-12-27"
+      },
       {
         "name": "Luka Doncic",
         "pos": "Guard",
@@ -422,6 +429,27 @@
     ],
     "MIN": [
       {
+        "name": "Terrence Shannon Jr.",
+        "pos": "Guard",
+        "st": "Out",
+        "detail": "Wrist",
+        "returnDate": "2026-12-28"
+      },
+      {
+        "name": "Bones Hyland",
+        "pos": "Guard",
+        "st": "Out",
+        "detail": "Ankle",
+        "returnDate": "2026-12-28"
+      },
+      {
+        "name": "Donte DiVincenzo",
+        "pos": "Guard",
+        "st": "Out",
+        "detail": "Achilles",
+        "returnDate": "2026-12-28"
+      },
+      {
         "name": "Jonathan Kuminga",
         "pos": "Forward",
         "st": "Day-To-Day",
@@ -431,30 +459,16 @@
       {
         "name": "Jaylen Clark",
         "pos": "Guard",
-        "st": "Day-To-Day",
+        "st": "Out",
         "detail": "Hamstring",
-        "returnDate": "2026-12-27"
-      },
-      {
-        "name": "Terrence Shannon Jr.",
-        "pos": "Guard",
-        "st": "Day-To-Day",
-        "detail": "Wrist",
-        "returnDate": "2026-12-27"
-      },
-      {
-        "name": "Bones Hyland",
-        "pos": "Guard",
-        "st": "Day-To-Day",
-        "detail": "Ankle",
-        "returnDate": "2026-12-27"
+        "returnDate": "2026-12-28"
       },
       {
         "name": "Joan Beringer",
         "pos": "Forward",
         "st": "Out",
         "detail": "Knee",
-        "returnDate": "2026-12-27"
+        "returnDate": "2026-12-28"
       },
       {
         "name": "Anthony Edwards",
@@ -555,6 +569,13 @@
     ],
     "ORL": [
       {
+        "name": "Kevin Porter Jr.",
+        "pos": "Guard",
+        "st": "Out",
+        "detail": "Hip",
+        "returnDate": "2026-12-27"
+      },
+      {
         "name": "Jase Richardson",
         "pos": "Guard",
         "st": "Out",
@@ -621,13 +642,6 @@
       }
     ],
     "PHX": [
-      {
-        "name": "Collin Gillespie",
-        "pos": "Guard",
-        "st": "Out",
-        "detail": "Ankle",
-        "returnDate": "2026-12-26"
-      },
       {
         "name": "Dillon Brooks",
         "pos": "Forward",
