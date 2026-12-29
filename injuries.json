@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T02:55:51.167709+00:00",
+  "updated_at": "2026-12-29T12:25:36.490116+00:00",
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "teams": {
     "ATL": [
@@ -164,6 +164,13 @@
     ],
     "DEN": [
       {
+        "name": "Derrick Jones Jr.",
+        "pos": "Forward",
+        "st": "Day-To-Day",
+        "detail": "Groin",
+        "returnDate": "2026-12-31"
+      },
+      {
         "name": "Rui Hachimura",
         "pos": "Forward",
         "st": "Out",
@@ -223,6 +230,13 @@
       }
     ],
     "GSW": [
+      {
+        "name": "Will Richard",
+        "pos": "Guard",
+        "st": "Out",
+        "detail": "Back",
+        "returnDate": "2026-12-30"
+      },
       {
         "name": "Stephen Curry",
         "pos": "Guard",
@@ -391,7 +405,7 @@
         "pos": "Center",
         "st": "Day-To-Day",
         "detail": "Toe",
-        "returnDate": "2026-12-28"
+        "returnDate": "2026-12-30"
       },
       {
         "name": "Ty Jerome",
