@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T06:10:50.650707+00:00",
+  "updated_at": "2026-12-30T16:01:26.115285+00:00",
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "teams": {
     "ATL": [
@@ -100,6 +100,13 @@
     ],
     "DAL": [
       {
+        "name": "Cooper Flagg",
+        "pos": "Forward",
+        "st": "Day-To-Day",
+        "detail": "Arm",
+        "returnDate": "2027-01-01"
+      },
+      {
         "name": "Tobi Lawal",
         "pos": "Forward",
         "st": "Out",
@@ -166,6 +173,13 @@
       }
     ],
     "DET": [
+      {
+        "name": "Ugonna Onyenso",
+        "pos": "Center",
+        "st": "Day-To-Day",
+        "detail": "Knee",
+        "returnDate": "2026-12-31"
+      },
       {
         "name": "Tolu Smith",
         "pos": "Forward",
@@ -243,7 +257,7 @@
       {
         "name": "Tari Eason",
         "pos": "Forward",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Thigh",
         "returnDate": "2026-12-30"
       }
@@ -298,7 +312,7 @@
       {
         "name": "Cameron Carr",
         "pos": "Guard",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Hip",
         "returnDate": "2026-12-31"
       }
@@ -307,7 +321,7 @@
       {
         "name": "Kris Murray",
         "pos": "Forward",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Back",
         "returnDate": "2027-01-03"
       },
@@ -458,7 +472,7 @@
         "pos": "Forward",
         "st": "Day-To-Day",
         "detail": "Hamstring",
-        "returnDate": "2026-12-29"
+        "returnDate": "2027-01-01"
       },
       {
         "name": "Mohamed Diawara",
@@ -514,6 +528,13 @@
     ],
     "ORL": [
       {
+        "name": "Noah Penda",
+        "pos": "Forward",
+        "st": "Out",
+        "detail": "Hamstring",
+        "returnDate": "2027-01-12"
+      },
+      {
         "name": "Jonathan Isaac",
         "pos": "Forward",
         "st": "Out",
@@ -540,13 +561,6 @@
         "st": "Out",
         "detail": "Pectoral",
         "returnDate": "2027-10-01"
-      },
-      {
-        "name": "Noah Penda",
-        "pos": "Forward",
-        "st": "Out",
-        "detail": "Hamstring",
-        "returnDate": "2027-01-12"
       },
       {
         "name": "Izaiyah Nelson",
@@ -647,7 +661,7 @@
         "pos": "Forward",
         "st": "Day-To-Day",
         "detail": "Lower Leg",
-        "returnDate": "2026-12-29"
+        "returnDate": "2026-12-31"
       },
       {
         "name": "Jayden Quaintance",
