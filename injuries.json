@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:09:37.436304+00:00",
+  "updated_at": "2026-12-31T16:21:06.716423+00:00",
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "teams": {
     "ATL": [
@@ -59,6 +59,13 @@
     ],
     "CHA": [
       {
+        "name": "Grant Williams",
+        "pos": "Forward",
+        "st": "Out",
+        "detail": "Personal",
+        "returnDate": "2027-01-02"
+      },
+      {
         "name": "Kon Knueppel",
         "pos": "Guard",
         "st": "Out",
@@ -74,6 +81,13 @@
       }
     ],
     "CHI": [
+      {
+        "name": "Tobe Awaka",
+        "pos": "Forward",
+        "st": "Day-To-Day",
+        "detail": "Shoulder",
+        "returnDate": "2027-01-01"
+      },
       {
         "name": "Jalen Smith",
         "pos": "Forward",
@@ -277,6 +291,13 @@
       }
     ],
     "IND": [
+      {
+        "name": "T.J. McConnell",
+        "pos": "Guard",
+        "st": "Day-To-Day",
+        "detail": "Hamstring",
+        "returnDate": "2026-12-31"
+      },
       {
         "name": "Tyrese Haliburton",
         "pos": "Guard",
