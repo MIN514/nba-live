@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T01:22:03.628944+00:00",
+  "updated_at": "2027-01-01T12:43:42.012519+00:00",
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "teams": {
     "ATL": [
@@ -193,17 +193,17 @@
     ],
     "DEN": [
       {
+        "name": "Derrick Jones Jr.",
+        "pos": "Forward",
+        "st": "Day-To-Day",
+        "detail": "Groin",
+        "returnDate": "2027-01-02"
+      },
+      {
         "name": "Rui Hachimura",
         "pos": "Forward",
         "st": "Out",
         "detail": "Illness",
-        "returnDate": "2027-01-02"
-      },
-      {
-        "name": "Derrick Jones Jr.",
-        "pos": "Forward",
-        "st": "Out",
-        "detail": "Groin",
         "returnDate": "2027-01-02"
       },
       {
@@ -428,7 +428,7 @@
       {
         "name": "Tim Hardaway Jr.",
         "pos": "Guard",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Illness",
         "returnDate": "2027-01-02"
       }
@@ -509,40 +509,47 @@
     ],
     "NOP": [
       {
-        "name": "Herbert Jones",
+        "name": "Zion Williamson",
         "pos": "Forward",
-        "st": "Out",
-        "detail": "Ankle",
+        "st": "Day-To-Day",
+        "detail": "Back",
         "returnDate": "2027-01-02"
       },
       {
         "name": "Michael Porter Jr.",
         "pos": "Forward",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Illness",
         "returnDate": "2027-01-02"
       },
       {
-        "name": "Zion Williamson",
+        "name": "Herbert Jones",
         "pos": "Forward",
-        "st": "Out",
-        "detail": "Back",
+        "st": "Day-To-Day",
+        "detail": "Ankle",
         "returnDate": "2027-01-02"
       }
     ],
     "NYK": [
       {
+        "name": "OG Anunoby",
+        "pos": "Forward",
+        "st": "Day-To-Day",
+        "detail": "Toe",
+        "returnDate": "2027-01-02"
+      },
+      {
         "name": "Landry Shamet",
         "pos": "Guard",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Calf",
         "returnDate": "2027-01-02"
       },
       {
-        "name": "OG Anunoby",
-        "pos": "Forward",
-        "st": "Out",
-        "detail": "Toe",
+        "name": "Jordan Clarkson",
+        "pos": "Guard",
+        "st": "Day-To-Day",
+        "detail": "Foot",
         "returnDate": "2027-01-02"
       },
       {
@@ -726,16 +733,9 @@
     ],
     "SAC": [
       {
-        "name": "Domantas Sabonis",
-        "pos": "Forward",
-        "st": "Day-To-Day",
-        "detail": "Face",
-        "returnDate": "2026-12-31"
-      },
-      {
         "name": "De'Andre Hunter",
         "pos": "Forward",
-        "st": "Out",
+        "st": "Day-To-Day",
         "detail": "Hip",
         "returnDate": "2027-01-02"
       },
