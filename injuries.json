@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T05:59:32.560986+00:00",
+  "updated_at": "2027-01-02T15:16:50.531983+00:00",
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "teams": {
     "ATL": [
@@ -48,6 +48,13 @@
     ],
     "BOS": [
       {
+        "name": "Paul George",
+        "pos": "Forward",
+        "st": "Day-To-Day",
+        "detail": "Arm",
+        "returnDate": "2027-01-02"
+      },
+      {
         "name": "Jayson Tatum",
         "pos": "Forward",
         "st": "Day-To-Day",
@@ -66,13 +73,6 @@
         "pos": "Guard",
         "st": "Day-To-Day",
         "detail": "Wrist",
-        "returnDate": "2027-01-02"
-      },
-      {
-        "name": "Paul George",
-        "pos": "Forward",
-        "st": "Day-To-Day",
-        "detail": "Arm",
         "returnDate": "2027-01-02"
       }
     ],
@@ -357,17 +357,17 @@
     ],
     "LAC": [
       {
-        "name": "Baba Miller",
-        "pos": "Forward",
-        "st": "Day-To-Day",
-        "detail": "Foot",
-        "returnDate": "2027-01-03"
-      },
-      {
         "name": "Jalen Pickett",
         "pos": "Guard",
         "st": "Day-To-Day",
         "detail": "Calf",
+        "returnDate": "2027-01-03"
+      },
+      {
+        "name": "Baba Miller",
+        "pos": "Forward",
+        "st": "Day-To-Day",
+        "detail": "Foot",
         "returnDate": "2027-01-03"
       },
       {
@@ -620,7 +620,7 @@
         "pos": "Forward",
         "st": "Day-To-Day",
         "detail": "Hamstring",
-        "returnDate": "2027-01-01"
+        "returnDate": "2027-01-03"
       }
     ],
     "OKC": [
